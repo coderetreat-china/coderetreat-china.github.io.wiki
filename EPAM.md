@@ -1,0 +1,1 @@
+[LOCATIONS CAPACITY & FACILITIES, GCR 2015](https://kb.epam.com/pages/viewpage.action?pageId=311399630)
